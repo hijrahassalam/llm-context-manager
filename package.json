@@ -1,0 +1,37 @@
+{
+  "name": "llm-context-manager",
+  "version": "1.0.0",
+  "description": "Prevent context window overflow in LLM apps — sliding window, compaction, token counting, zero dependencies",
+  "type": "module",
+  "main": "src/index.js",
+  "exports": {
+    ".": "./src/index.js",
+    "./tokenizer": "./src/tokenizer.js",
+    "./strategies": "./src/strategies.js",
+    "./manager": "./src/manager.js",
+    "./middleware": "./src/middleware.js"
+  },
+  "bin": {
+    "llm-ctx": "./cli/index.js"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "cli": "node cli/index.js"
+  },
+  "keywords": [
+    "llm", "context", "window", "token", "management",
+    "sliding-window", "compaction", "summarization",
+    "openai", "anthropic", "xiaomi", "deepseek", "openrouter"
+  ],
+  "author": "Hijrah Assalam",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "files": [
+    "src/",
+    "cli/",
+    "README.md",
+    "LICENSE"
+  ]
+}
